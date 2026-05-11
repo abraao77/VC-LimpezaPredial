@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/VC-LimpezaPredial/static/css/main.12b5204e.css",
+    "main.js": "/VC-LimpezaPredial/static/js/main.dc5567be.js",
+    "index.html": "/VC-LimpezaPredial/index.html",
+    "main.12b5204e.css.map": "/VC-LimpezaPredial/static/css/main.12b5204e.css.map",
+    "main.dc5567be.js.map": "/VC-LimpezaPredial/static/js/main.dc5567be.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.12b5204e.css",
+    "static/js/main.dc5567be.js"
+  ]
+}
